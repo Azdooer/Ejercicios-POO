@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("20251900152_Iván_Machado_Ejercicio4_Transporte_Urbano")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3bdbb56c338de7e867a334e2acf4124076fba1ed")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+238df2931d281a284bf046fef1fb21acd4f3fad1")]
 [assembly: System.Reflection.AssemblyProductAttribute("20251900152_Iván_Machado_Ejercicio4_Transporte_Urbano")]
 [assembly: System.Reflection.AssemblyTitleAttribute("20251900152_Iván_Machado_Ejercicio4_Transporte_Urbano")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

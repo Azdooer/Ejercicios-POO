@@ -25,7 +25,11 @@ namespace _20251900152_Iván_Machado_Ejercicio4_Transporte_Urbano
             Console.WriteLine($"Tipo de vehículo: {TipoDeVehiculo}");
             Console.WriteLine($"Placa del vehículo: {Placa}");
             Console.WriteLine($"Capacidad de pasajero del vehículo: {CapacidadDePasajeros}");
-            Console.WriteLine($"Velocidad maxima del vehículo: {VelocidadMaxima}"); ;
+            Console.WriteLine($"Velocidad maxima del vehículo: {VelocidadMaxima} km/h");
+        }
+        public void recorrerKilometors()
+        {
+            Console.WriteLine($"El auto ha recorrido {KilometrosRecorridos} km");
         }
     }
 }

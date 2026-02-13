@@ -45,10 +45,6 @@ namespace _20251900152_Iván_Machado_Ejercicio4_Transporte_Urbano
         }
 
         //Metodos
-        public void recorrerKilometors()
-        {
-            Console.WriteLine($"El auto ha recorrido {KilometrosRecorridos} km");
-        }
         public abstract void MostrarInfo();
         public abstract void Calcularcosto();
     }

@@ -1,2 +1,34 @@
-﻿Console.WriteLine("Iván Ernesto Machado Obando 2025190015\n");
+﻿using _20251900152_Iván_Machado_Ejercicio4_Transporte_Urbano;
+Console.WriteLine("Iván Ernesto Machado Obando 2025190015\n");
 Console.WriteLine("===== 10 Kilómetros =====\n");
+BusUrbano busUrbano1 = new BusUrbano("Bus Urbano", "DGT 0182", 28, 100, 10,100);
+busUrbano1.MostrarInfo();
+busUrbano1.recorrerKilometors();
+busUrbano1.Calcularcosto();
+Console.WriteLine(" ");
+BicicletaElectrica bicicletaElectrica1 = new BicicletaElectrica("Bicileta electrica","ADF 0029", 1, 30, 10, 40);
+bicicletaElectrica1.MostrarInfo();
+bicicletaElectrica1.recorrerKilometors();
+bicicletaElectrica1.Calcularcosto();
+Console.WriteLine(" ");
+Taxi taxi1 = new Taxi("Taxi", "RTE 9207", 4, 120, 10, 50 ,15);
+taxi1.MostrarInfo();
+taxi1.recorrerKilometors();
+taxi1.Calcularcosto();
+
+
+Console.WriteLine("\n===== 30 Kilómetros =====\n");
+BusUrbano busUrbano2 = new BusUrbano("Bus Urbano", "DGT 0182", 28, 100, 30, 100);
+busUrbano2.MostrarInfo();
+busUrbano2.recorrerKilometors();
+busUrbano2.Calcularcosto();
+Console.WriteLine(" ");
+BicicletaElectrica bicicletaElectrica2 = new BicicletaElectrica("Bicileta electrica", "ADF 0029", 1, 30, 30, 40);
+bicicletaElectrica2.MostrarInfo();
+bicicletaElectrica2.recorrerKilometors();
+bicicletaElectrica2.Calcularcosto();
+Console.WriteLine(" ");
+Taxi taxi2 = new Taxi("Taxi", "RTE 9207", 4, 120, 30, 50, 15);
+taxi2.MostrarInfo();
+taxi2.recorrerKilometors();
+taxi2.Calcularcosto();
