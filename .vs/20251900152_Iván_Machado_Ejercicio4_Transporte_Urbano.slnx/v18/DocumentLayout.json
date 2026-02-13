@@ -3,8 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\Azdooer\\Desktop\\POO\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{DB72B8B5-724E-03C1-8550-37467CD5763F}|20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano.csproj|c:\\users\\azdooer\\desktop\\poo\\20251900152_iv\u00E1n_machado_ejercicio4_transporte_urbano\\20251900152_iv\u00E1n_machado_ejercicio4_transporte_urbano\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB72B8B5-724E-03C1-8550-37467CD5763F}|20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano.csproj|solutionrelative:20251900152_iv\u00E1n_machado_ejercicio4_transporte_urbano\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{DB72B8B5-724E-03C1-8550-37467CD5763F}|20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano.csproj|c:\\users\\azdooer\\desktop\\poo\\20251900152_iv\u00E1n_machado_ejercicio4_transporte_urbano\\20251900152_iv\u00E1n_machado_ejercicio4_transporte_urbano\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DB72B8B5-724E-03C1-8550-37467CD5763F}|20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano.csproj|solutionrelative:20251900152_iv\u00E1n_machado_ejercicio4_transporte_urbano\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB72B8B5-724E-03C1-8550-37467CD5763F}|20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano.csproj|c:\\users\\azdooer\\desktop\\poo\\20251900152_iv\u00E1n_machado_ejercicio4_transporte_urbano\\20251900152_iv\u00E1n_machado_ejercicio4_transporte_urbano\\busurbano.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB72B8B5-724E-03C1-8550-37467CD5763F}|20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano.csproj|solutionrelative:20251900152_iv\u00E1n_machado_ejercicio4_transporte_urbano\\busurbano.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB72B8B5-724E-03C1-8550-37467CD5763F}|20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano.csproj|c:\\users\\azdooer\\desktop\\poo\\20251900152_iv\u00E1n_machado_ejercicio4_transporte_urbano\\20251900152_iv\u00E1n_machado_ejercicio4_transporte_urbano\\bicicletaelectrica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB72B8B5-724E-03C1-8550-37467CD5763F}|20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano.csproj|solutionrelative:20251900152_iv\u00E1n_machado_ejercicio4_transporte_urbano\\bicicletaelectrica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB72B8B5-724E-03C1-8550-37467CD5763F}|20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano.csproj|c:\\users\\azdooer\\desktop\\poo\\20251900152_iv\u00E1n_machado_ejercicio4_transporte_urbano\\20251900152_iv\u00E1n_machado_ejercicio4_transporte_urbano\\taxi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB72B8B5-724E-03C1-8550-37467CD5763F}|20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano.csproj|solutionrelative:20251900152_iv\u00E1n_machado_ejercicio4_transporte_urbano\\taxi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,7 +30,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -22,13 +38,65 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Taxi.cs",
+              "DocumentMoniker": "C:\\Users\\Azdooer\\Desktop\\POO\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\Taxi.cs",
+              "RelativeDocumentMoniker": "20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\Taxi.cs",
+              "ToolTip": "C:\\Users\\Azdooer\\Desktop\\POO\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\Taxi.cs",
+              "RelativeToolTip": "20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\Taxi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:17:29.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BicicletaElectrica.cs",
+              "DocumentMoniker": "C:\\Users\\Azdooer\\Desktop\\POO\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\BicicletaElectrica.cs",
+              "RelativeDocumentMoniker": "20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\BicicletaElectrica.cs",
+              "ToolTip": "C:\\Users\\Azdooer\\Desktop\\POO\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\BicicletaElectrica.cs",
+              "RelativeToolTip": "20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\BicicletaElectrica.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:17:46.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BusUrbano.cs",
+              "DocumentMoniker": "C:\\Users\\Azdooer\\Desktop\\POO\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\BusUrbano.cs",
+              "RelativeDocumentMoniker": "20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\BusUrbano.cs",
+              "ToolTip": "C:\\Users\\Azdooer\\Desktop\\POO\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\BusUrbano.cs",
+              "RelativeToolTip": "20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\BusUrbano.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:17:19.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Vehiculo.cs",
+              "DocumentMoniker": "C:\\Users\\Azdooer\\Desktop\\POO\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\Vehiculo.cs",
+              "RelativeDocumentMoniker": "20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\Vehiculo.cs",
+              "ToolTip": "C:\\Users\\Azdooer\\Desktop\\POO\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\Vehiculo.cs",
+              "RelativeToolTip": "20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\Vehiculo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:00:34.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Azdooer\\Desktop\\POO\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\Program.cs",
               "RelativeDocumentMoniker": "20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\Program.cs",
               "ToolTip": "C:\\Users\\Azdooer\\Desktop\\POO\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\Program.cs",
               "RelativeToolTip": "20251900152_Iv\u00E1n_Machado_Ejercicio4_Transporte_Urbano\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAApAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-11T22:22:32.057Z",
               "EditorCaption": ""
